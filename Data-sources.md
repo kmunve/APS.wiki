@@ -16,9 +16,10 @@ The MetCoop version of the Arome numerical weather prediction model, ran by a co
 URL: [thredds](http://thredds.met.no/thredds/metno.html)
 
 
-### Eklima
+### eKlima
 
-
+[eKlima](http://www.eklima.no) is a web portal which gives free access to the climate database of the Norwegian Meteorological Institute, for all. The climate database contains data from all present and past weather stations of the Norwegian Meteorological institute, as well as data from other institutions (owners) that are allowed distributed. 
+We access the data through the [chartserver API](http://www.api.nve.no), which is part of XGeo.
 
 ## Observations
 
