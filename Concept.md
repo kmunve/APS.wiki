@@ -1,0 +1,9 @@
+Regional avalanche forecasting assesses the potential evolution of the avalanche danger within a region. The avalanche danger describes the likelihood and destructive size of avalanches within an area of minimum 100 km2. The avalanche bulletin issued by the Norwegian Avalanche Warning Service rates the daily avalanche danger by a danger level and up to three avalanche problems.
+The Avalanche Problem Solver (APS) is a collection of tools to assess the spatial and temporal distribution of factors influencing the regional avalanche danger. Several data sources (see sec. Data sources), distributed and point observations, are analyzed and set in context to each other.
+Gridded data is preferably projected on the 1x1 km xgeo-grid. Relevant factors are calculated on each grid point. Where applicable, a spatial analysis over a larger area (e.g. 10x10 cells), will be performed to assess the spatial and/or temporal consistency/average of each cell/position.
+
+
+## Avalanche problems scoring system
+
+In order to determine the relevance of each avalanche problem within a grid-cell/point/area we define a scoring system that allows comparing them. We identify the factors that will influence if an AP is present and/or of concern. The factors are divided in _main factors_ and _weighting factors_. Main factors are those that are required for the individual AP (e.g., a new snow problem requires a recent snowfall). Weighting factors are those that contribute to an AP. They can make them more or less severe, but do not influence their existence (e.g., a new snow problem might be less severe if the bonding to the existing snow surface is favorable).
+The main factors define the scoring range (0-100 points). Weighting factors only apply a weight within an adequate range (e.g. 0.8-1.0, default 0.9) to the score derived from the main factors. 
