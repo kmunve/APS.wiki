@@ -1,3 +1,25 @@
+### RegObs
+
+regObs is the observational database of the Norwegian Avalanche Warning Service. It is open access. Everybody can submit or view all observations. Data can be accessed via an API, a website, or an app.
+URL: [regObs](http://www.regobs.no) / [regObs-api](http://api.nve.no)
+
+
+### Xgeo
+
+Xgeo is a map-centric web portal that provides access to gridded data on weather, soil and snow information over Norway and parts of Sweden. It is an interface to RegObs data, data from automatic weather stations, web cams and other sources relevant for geohazard monitoring. The portal is public and provides on open API.
+URL: [xgeo.no](http://www.xgeo.no) / [chart server](http://h-web01.nve.no/chartserver/) / [map server](http://gis3.nve.no/map/rest/services/Mapservices/XgeoDynamic/MapServer/0)
+
+
+### AROME-MEPS
+
+The MetCoop version of the Arome numerical weather prediction model, ran by a collaboration between the Norwegian and Swedish meteorological services, provides a prognosis of atmospheric variables over most parts of Scandinavia. Data is publicly available via an API or a thredds-server.
+URL: [thredds](http://thredds.met.no/thredds/metno.html)
+
+
+### Eklima
+
+
+
 ## Observations
 
 ### regObs
