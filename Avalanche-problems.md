@@ -23,9 +23,10 @@ Factors|Main|Weighting
 
 We calculate the score for each time step based on the factors value at that given time step. The resulting score will be added or subtracted from the previous score.
 
-Reduction should also depend on the height of the previous score
+Reduction should also depend on the height of the previous score, e.g high values drop faster than low values!?
 
-e.g high values drop faster than low values!?
+The new snow problem is very dynamic. It will raise quickly and decay quickly under certain conditions.
+
 
 
 
