@@ -7,6 +7,7 @@ The main factors define the scoring range (0-100 points). Weighting factors only
 
 Each AP has a decay-function that controls the decay of the score over time given that its driving factors are no longer relevant/pronounced.
 
+The adavantage of using a score and decay function is that the previous state of the snowpack is taken into account in a computing-efficient manner. Its down-side is that it is difficult to follow the effect of previous events in detail and refine the scoring system based on simple examples.
 
 # New snow problem
 
