@@ -2,4 +2,4 @@ Regional avalanche forecasting assesses the potential evolution of the avalanche
 The Avalanche Problem Solver (APS) is a collection of tools to assess the spatial and temporal distribution of factors influencing the regional avalanche danger. Several data sources (see sec. Data sources), distributed and point observations, are analyzed and set in context to each other.
 Gridded data is preferably projected on the 1x1 km xgeo-grid. Relevant factors are calculated on each grid point. Where applicable, a spatial analysis over a larger area (e.g. 10x10 cells), will be performed to assess the spatial and/or temporal consistency/average of each cell/position.
 
-See also Avalanche problems scoring system
+See also [Avalanche problems](Avalanche-problems)
